@@ -1,0 +1,43 @@
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 0;
+        gap: 0;
+    }
+
+    .info {
+        width: 100%;
+        height: auto;
+        text-align: center;
+        transform: scale(0.9);
+    }
+
+    #formulario {
+        width: 100%;
+        height: auto;
+        padding: 20px 0;
+        transform: scale(0.8);
+    }
+
+    .campo {
+        width: 90%;
+    }
+
+    .campo.mensagem {
+        height: 100px;
+        padding-bottom: 75px;
+    }
+
+    .informe {
+        margin: -15px 0 -8px 20px;
+    }
+
+    .nota {
+        margin: -8px 0 5px 20px;
+    }
+
+    button {
+        width: 90%;
+    }
+}
