@@ -48,6 +48,11 @@ h1 {
 .campo.mensagem {
     height: 100px;
     padding-bottom: 75px;
+    resize: none;
+}
+
+.campo.mensagem::placeholder{
+    font-family: 'Roboto', sans-serif;
 }
 
 .campo::placeholder {
